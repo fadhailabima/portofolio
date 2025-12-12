@@ -47,15 +47,15 @@ export default function Navbar() {
           : `transition-all duration-300 ease-in-out ${!isPageTop ? "-translate-y-full" : "translate-y-0"}`
       }`}
     >
-      <div className="flex h-16 items-center justify-between px-7 lg:px-14">
-        <Link href="/" className="group flex items-center gap-3 text-accent" scroll={false}>
+      <div className="flex h-16 items-center justify-between px-4 sm:px-7 lg:px-14">
+        <Link href="/" className="group flex items-center gap-2 text-accent sm:gap-3" scroll={false}>
           <svg
-            width="32"
-            height="32"
+            width="28"
+            height="28"
             viewBox="0 0 64 64"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="transition-transform duration-300 group-hover:scale-110"
+            className="transition-transform duration-300 group-hover:scale-110 sm:h-8 sm:w-8"
           >
             <defs>
               <linearGradient id="navLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -82,7 +82,7 @@ export default function Navbar() {
             </text>
           </svg>
           <h1
-            className="transform bg-gradient-to-r from-accent to-secondary bg-clip-text text-2xl font-semibold text-transparent transition-all duration-300 group-hover:scale-105 group-hover:from-secondary group-hover:to-accent"
+            className="hidden transform bg-gradient-to-r from-accent to-secondary bg-clip-text text-xl font-semibold text-transparent transition-all duration-300 group-hover:scale-105 group-hover:from-secondary group-hover:to-accent sm:block sm:text-2xl"
             data-aos="fade-down"
             data-aos-once="true"
           >
@@ -133,8 +133,8 @@ export default function Navbar() {
         }`}
       >
         <div className="fixed top-0 z-0 h-full w-full backdrop-blur-sm"></div>
-        <div className="fixed right-0 top-0 z-[99] h-full w-3/4 bg-base_col_darker drop-shadow-lg md:w-1/2">
-          <div className="mt-44 flex flex-col items-center justify-center gap-12 text-base md:text-lg">
+        <div className="fixed right-0 top-0 z-[99] h-full w-4/5 bg-base_col_darker drop-shadow-lg sm:w-3/4 md:w-1/2">
+          <div className="mt-32 flex flex-col items-center justify-center gap-8 text-base sm:mt-44 sm:gap-12 md:text-lg">
             {NAVBAR_ITEMS.map((item, index) => (
               <Link
                 href={item.href}

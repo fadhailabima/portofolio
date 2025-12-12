@@ -78,14 +78,14 @@ const MainContent: FC = () => {
   return (
     <section
       id="main-content"
-      className="relative flex min-h-[600px] w-full flex-col items-center justify-center overflow-hidden py-12 text-center"
+      className="relative flex min-h-[400px] w-full flex-col items-center justify-center overflow-hidden py-8 text-center sm:min-h-[500px] sm:py-10 md:min-h-[600px] md:py-12"
     >
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-base_col_darker/20 to-transparent" />
 
       {/* Interactive light orb */}
       <div
-        className="absolute h-72 w-72 rounded-full bg-gradient-to-r from-accent/10 to-secondary/10 blur-3xl transition-all duration-700 ease-out"
+        className="absolute h-48 w-48 rounded-full bg-gradient-to-r from-accent/10 to-secondary/10 blur-3xl transition-all duration-700 ease-out sm:h-60 sm:w-60 md:h-72 md:w-72"
         style={{
           left: mounted ? mousePosition.x / 10 : 0,
           top: mounted ? mousePosition.y / 10 : 0,
@@ -95,37 +95,37 @@ const MainContent: FC = () => {
       />
 
       {/* Enhanced Main content */}
-      <div className="relative z-40 mx-auto mb-8 max-w-5xl md:mb-12">
+      <div className="relative z-40 mx-auto mb-6 max-w-5xl px-4 sm:mb-8 sm:px-6 md:mb-12">
         {/* Hero Card */}
-        <div className="glass-strong group relative transform rounded-3xl border border-white/20 p-8 shadow-2xl transition-all duration-500 hover:scale-102 md:p-12">
+        <div className="glass-strong group relative transform rounded-2xl border border-white/20 p-6 shadow-2xl transition-all duration-500 hover:scale-102 sm:rounded-3xl sm:p-8 md:p-10 lg:p-12">
           {/* Enhanced animated border */}
-          <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-accent via-secondary to-accent opacity-0 blur-sm transition-all duration-500 group-hover:opacity-40" />
+          <div className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-accent via-secondary to-accent opacity-0 blur-sm transition-all duration-500 group-hover:opacity-40 sm:rounded-3xl" />
 
           <div className="relative">
             {/* Enhanced section label */}
             <div
-              className="bg-accent/15 mb-6 inline-flex items-center gap-2 rounded-full border border-accent/40 px-5 py-3 font-mono text-sm font-medium text-accent shadow-sm"
+              className="bg-accent/15 mb-4 inline-flex items-center gap-2 rounded-full border border-accent/40 px-4 py-2 font-mono text-xs font-medium text-accent shadow-sm sm:mb-6 sm:px-5 sm:py-3 sm:text-sm"
               data-aos="fade-up"
             >
-              <span className="h-2 w-2 animate-pulse rounded-full bg-accent" />
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-accent sm:h-2 sm:w-2" />
               What I Do
             </div>
 
             <h2
-              className="mb-8 text-4xl font-bold leading-tight md:text-5xl lg:text-6xl xl:text-7xl"
+              className="mb-6 text-3xl font-bold leading-tight sm:mb-8 sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
               data-aos="zoom-in-up"
               data-aos-duration="500"
             >
               <span className="bg-300% block animate-gradient bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent">
                 Crafting Digital
               </span>
-              <span className="bg-300% mt-3 block animate-gradient bg-gradient-to-r from-accent via-secondary to-accent bg-clip-text text-transparent">
+              <span className="bg-300% mt-2 block animate-gradient bg-gradient-to-r from-accent via-secondary to-accent bg-clip-text text-transparent sm:mt-3">
                 Excellence
               </span>
             </h2>
 
             <p
-              className="mb-12 max-w-3xl text-lg leading-relaxed text-primary md:text-xl lg:text-2xl"
+              className="mb-8 max-w-3xl px-2 text-base leading-relaxed text-primary sm:mb-10 sm:px-0 sm:text-lg md:mb-12 md:text-xl lg:text-2xl"
               data-aos="fade-up"
               data-aos-delay="200"
             >
@@ -137,7 +137,11 @@ const MainContent: FC = () => {
             </p>
 
             {/* Enhanced Interactive Services Grid */}
-            <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-3" data-aos="fade-up" data-aos-delay="300">
+            <div
+              className="mb-8 grid grid-cols-1 gap-4 sm:mb-10 sm:gap-6 md:mb-12 md:grid-cols-3"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
               {[
                 {
                   icon: "🔧",
@@ -169,7 +173,7 @@ const MainContent: FC = () => {
               ].map(service => (
                 <div
                   key={service.title}
-                  className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-md transition-all duration-500 hover:scale-105 hover:border-accent/30 hover:bg-white/10 hover:shadow-2xl hover:shadow-accent/25"
+                  className="group relative overflow-hidden rounded-xl border border-white/10 bg-white/5 p-4 backdrop-blur-md transition-all duration-500 hover:scale-105 hover:border-accent/30 hover:bg-white/10 hover:shadow-2xl hover:shadow-accent/25 sm:rounded-2xl sm:p-6"
                   data-aos="zoom-in"
                   data-aos-delay={`${400 + service.index * 100}`}
                   onMouseEnter={() => {
@@ -184,28 +188,28 @@ const MainContent: FC = () => {
                   />
 
                   {/* Morphing border effect */}
-                  <div className="animate-morphing absolute -inset-1 rounded-2xl bg-gradient-to-r from-accent/20 via-secondary/20 to-accent/20 opacity-0 blur-xl transition-opacity duration-500 group-hover:opacity-60" />
+                  <div className="animate-morphing absolute -inset-1 rounded-xl bg-gradient-to-r from-accent/20 via-secondary/20 to-accent/20 opacity-0 blur-xl transition-opacity duration-500 group-hover:opacity-60 sm:rounded-2xl" />
 
                   <div className="relative">
                     {/* Enhanced icon with background */}
-                    <div className="mb-6 flex justify-center">
+                    <div className="mb-4 flex justify-center sm:mb-6">
                       <div
-                        className={`relative flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-r ${service.iconBg} shadow-lg transition-all duration-500 group-hover:rotate-12 group-hover:scale-110 group-hover:shadow-xl`}
+                        className={`relative flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r ${service.iconBg} shadow-lg transition-all duration-500 group-hover:rotate-12 group-hover:scale-110 group-hover:shadow-xl sm:h-16 sm:w-16 sm:rounded-2xl`}
                       >
-                        <span className="text-2xl">{service.icon}</span>
+                        <span className="text-xl sm:text-2xl">{service.icon}</span>
 
                         {/* Pulse ring effect */}
-                        <div className="absolute inset-0 rounded-2xl bg-white/20 opacity-0 transition-all duration-500 group-hover:animate-ping group-hover:opacity-100" />
+                        <div className="absolute inset-0 rounded-xl bg-white/20 opacity-0 transition-all duration-500 group-hover:animate-ping group-hover:opacity-100 sm:rounded-2xl" />
                       </div>
                     </div>
 
                     {/* Title with gradient text */}
-                    <h3 className="group-hover:gradient-text mb-4 text-center text-xl font-bold text-white transition-all duration-300">
+                    <h3 className="group-hover:gradient-text mb-3 text-center text-lg font-bold text-white transition-all duration-300 sm:mb-4 sm:text-xl">
                       {service.title}
                     </h3>
 
                     {/* Description */}
-                    <p className="mb-6 text-center text-sm leading-relaxed text-gray-300 transition-colors duration-300 group-hover:text-white">
+                    <p className="mb-4 text-center text-xs leading-relaxed text-gray-300 transition-colors duration-300 group-hover:text-white sm:mb-6 sm:text-sm">
                       {service.description}
                     </p>
 
@@ -240,33 +244,33 @@ const MainContent: FC = () => {
               {/* Main CTA Container */}
               <div className="relative">
                 {/* Background glow effect */}
-                <div className="absolute -inset-4 rounded-3xl bg-gradient-to-r from-accent/20 via-secondary/20 to-accent/20 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100" />
+                <div className="absolute -inset-4 rounded-2xl bg-gradient-to-r from-accent/20 via-secondary/20 to-accent/20 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100 sm:rounded-3xl" />
 
-                <div className="glass-strong group relative overflow-hidden rounded-3xl border border-white/20 p-8 shadow-2xl transition-all duration-500 hover:border-accent/40 hover:shadow-accent/20">
+                <div className="glass-strong group relative overflow-hidden rounded-2xl border border-white/20 p-6 shadow-2xl transition-all duration-500 hover:border-accent/40 hover:shadow-accent/20 sm:rounded-3xl sm:p-8">
                   {/* Animated background pattern */}
                   <div className="absolute inset-0 bg-gradient-to-r from-accent/5 via-transparent to-secondary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
                   {/* Content */}
-                  <div className="relative flex flex-col items-center gap-6 md:flex-row md:justify-between">
+                  <div className="relative flex flex-col items-center gap-4 sm:gap-6 md:flex-row md:justify-between">
                     {/* Left side - Text content */}
                     <div className="text-center md:text-left">
-                      <h3 className="group-hover:gradient-text mb-2 text-2xl font-bold text-white transition-all duration-300 md:text-3xl">
+                      <h3 className="group-hover:gradient-text mb-2 text-xl font-bold text-white transition-all duration-300 sm:text-2xl md:text-3xl">
                         Ready to Create Something Amazing?
                       </h3>
-                      <p className="max-w-md text-gray-300 transition-colors duration-300 group-hover:text-white">
+                      <p className="max-w-md text-sm text-gray-300 transition-colors duration-300 group-hover:text-white sm:text-base">
                         Let's collaborate and turn your vision into reality with cutting-edge technology.
                       </p>
                     </div>
 
                     {/* Right side - CTA buttons */}
-                    <div className="flex flex-col gap-4 sm:flex-row">
+                    <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:gap-4">
                       {/* Primary CTA */}
                       <a
                         href="mailto:bimadharmawan6@gmail.com"
                         onClick={e => {
                           handleRippleClick(e);
                         }}
-                        className="focus-ring group relative inline-block overflow-hidden rounded-xl bg-gradient-to-r from-accent to-secondary px-8 py-4 font-semibold text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-accent/50"
+                        className="focus-ring group relative inline-block w-full overflow-hidden rounded-lg bg-gradient-to-r from-accent to-secondary px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-accent/50 sm:w-auto sm:rounded-xl sm:px-8 sm:py-4 sm:text-base"
                       >
                         {/* Ripple effect */}
                         {rippleEffect.show && (
@@ -304,7 +308,7 @@ const MainContent: FC = () => {
                         href="https://drive.google.com/file/d/1lV4M37AvGsObb7SmAGQOpN3IwuABZn1X/view?usp=sharing"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="focus-ring group inline-block rounded-xl border-2 border-accent/40 bg-transparent px-8 py-4 font-semibold text-accent transition-all duration-300 hover:border-accent hover:bg-accent/10 hover:text-white"
+                        className="focus-ring group inline-block w-full rounded-lg border-2 border-accent/40 bg-transparent px-6 py-3 text-sm font-semibold text-accent transition-all duration-300 hover:border-accent hover:bg-accent/10 hover:text-white sm:w-auto sm:rounded-xl sm:px-8 sm:py-4 sm:text-base"
                       >
                         <span className="flex items-center gap-2">
                           <span className="text-lg">👁️</span>
@@ -327,7 +331,7 @@ const MainContent: FC = () => {
       </div>
 
       {/* Dominos background */}
-      <div className="bg-base-100 absolute z-0 m-auto h-[600px] w-[350px] transform opacity-25 transition-all duration-1000 hover:scale-105 md:w-[672px] lg:w-[825px] xl:w-[1080px]">
+      <div className="bg-base-100 absolute z-0 m-auto h-[400px] w-[280px] transform opacity-25 transition-all duration-1000 hover:scale-105 sm:h-[500px] sm:w-[350px] md:h-[600px] md:w-[672px] lg:w-[825px] xl:w-[1080px]">
         <Dominos />
       </div>
 

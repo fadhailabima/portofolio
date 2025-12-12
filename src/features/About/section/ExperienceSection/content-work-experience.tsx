@@ -7,10 +7,53 @@ import oracleIcon from "@icons/oracle.svg";
 import viteIcon from "@icons/vite.svg";
 import nodejsIcon from "@icons/nodejs.svg";
 import pythonIcon from "@icons/python.svg";
+import codeigniterIcon from "@icons/codeigniter.svg";
+import dockerIcon from "@icons/docker.svg";
+import golangIcon from "@icons/golang.svg";
 import Image from "next/image";
 
 export const ContentWorkExperience = () => {
   const datas = [
+    {
+      title: "Support Engineer",
+      url: "https://ilcs.co.id/",
+      company: "PT. Integrasi Logistik Cipta Solusi",
+      date: "Okt 2025 - Present",
+      description: (
+        <>
+          <li>
+            Provided Level 2 technical support for mission-critical logistics and terminal operating systems, ensuring high
+            availability and reliability.
+          </li>
+          <li>
+            Collaborated closely with Software Engineers and DevOps teams to identify bugs, test fixes, and deploy updates to
+            production.
+          </li>
+          <li>
+            Collaborated with the development team to integrate legacy APIs (built on CodeIgniter 3) into the Adhara Platform, a
+            B2B maritime digital ecosystem.
+          </li>
+        </>
+      ),
+      techs: [
+        {
+          name: "Oracle",
+          icon: oracleIcon
+        },
+        {
+          name: "CodeIgniter",
+          icon: codeigniterIcon
+        },
+        {
+          name: "Docker",
+          icon: dockerIcon
+        },
+        {
+          name: "Golang",
+          icon: golangIcon
+        }
+      ]
+    },
     {
       title: "IT Developer Internship",
       url: "https://widyapresisisolusi.com/",
@@ -48,7 +91,7 @@ export const ContentWorkExperience = () => {
         {
           name: "Node.js",
           icon: nodejsIcon
-        },
+        }
       ]
     },
     {
@@ -75,51 +118,7 @@ export const ContentWorkExperience = () => {
         {
           name: "TailwindCSS",
           icon: tailwindIcon
-        },
-      ]
-    },
-    {
-      title: "Fullstack Web Developer Intern",
-      url: "https://saprotan-utama.com/",
-      company: "PT. Saprotan Utama Nusantara",
-      date: "Jan 2024 - Mar 2024",
-      description: (
-        <>
-          <li>
-            Collaborated with stakeholders to gather and analyze business requirements, ensuring a comprehensive understanding
-            of the warehouse processes and workflow.
-          </li>
-          <li>
-            Developed a Warehouse Management System (WMS) application utilizing the FIFO (First-In-First-Out) method to ensure
-            efficient and organized inventory management.
-          </li>
-          <li>Developed RESTful APIs using Laravel, enabling seamless communication between the frontend and backend.</li>
-          <li>Implemented authentication and authorization mechanisms to ensure secure access to the WMS.</li>
-          <li>Integrated Laravel Eloquent ORM for simplified database interactions and maintenance.</li>
-          <li>Utilized Next.js to create a dynamic and responsive user interface for the WMS</li>
-          <li>
-            Implemented interactive dashboards for real-time inventory tracking, order processing, and warehouse analytics.
-          </li>
-          <li>Integrated state management solutions for efficient data flow within the application.</li>
-        </>
-      ),
-      techs: [
-        {
-          name: "Laravel",
-          icon: laravelIcon
-        },
-        {
-          name: "MySQL",
-          icon: mysqlIcon
-        },
-        {
-          name: "NextJS",
-          icon: nextjsIcon
-        },
-        {
-          name: "TailwindCSS",
-          icon: tailwindIcon
-        },
+        }
       ]
     }
   ];

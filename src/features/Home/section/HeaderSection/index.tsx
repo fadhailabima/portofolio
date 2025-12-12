@@ -48,7 +48,7 @@ const HeaderSection: FC = () => {
   // Prevent hydration mismatch by not rendering interactive elements until mounted
   if (!mounted) {
     return (
-      <section className="relative flex min-h-screen w-full flex-col justify-center overflow-hidden px-4 pt-32 pb-16 sm:px-6 md:px-12 md:pt-28 lg:px-20 lg:pt-24 xl:px-24">
+      <section className="relative flex min-h-screen w-full flex-col justify-center overflow-hidden px-4 pt-24 pb-12 sm:px-6 sm:pt-28 sm:pb-16 md:px-8 md:pt-32 lg:px-12 lg:pt-24 xl:px-20">
         {/* Simple loading state for SSR */}
         <div className="relative z-10 mx-auto w-full max-w-7xl">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
@@ -83,7 +83,7 @@ const HeaderSection: FC = () => {
     );
   }
   return (
-    <section className="relative flex min-h-screen w-full flex-col justify-center overflow-hidden px-4 pt-32 pb-16 sm:px-6 md:px-12 md:pt-28 lg:px-20 lg:pt-24 xl:px-24">
+    <section className="relative flex min-h-screen w-full flex-col justify-center overflow-hidden px-4 pt-24 pb-12 sm:px-6 sm:pt-28 sm:pb-16 md:px-8 md:pt-32 lg:px-12 lg:pt-24 xl:px-20">
       {/* Loading Overlay */}
       {isLoading && (
         <div className="absolute inset-0 z-50 flex items-center justify-center bg-base_col/80 backdrop-blur-sm">
@@ -155,20 +155,20 @@ const HeaderSection: FC = () => {
             </div>
 
             {/* Main Heading - Enhanced Typography */}
-            <h1 className="mb-4 leading-[1.1] tracking-tight" data-aos="fade-up" data-aos-delay="200">
-              <span className="block text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
+            <h1 className="mb-3 leading-[1.1] tracking-tight sm:mb-4" data-aos="fade-up" data-aos-delay="200">
+              <span className="block text-3xl font-bold sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl">
                 <span className="bg-300% animate-gradient bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent">
                   Fadhail Athaillah
                 </span>
               </span>
-              <span className="mt-2 block text-4xl font-bold text-primary/90 sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
+              <span className="mt-1.5 block text-3xl font-bold text-primary/90 sm:mt-2 sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl">
                 Bima.
               </span>
             </h1>
 
             {/* Subtitle */}
             <h2
-              className="mb-8 text-2xl font-bold text-primary/80 sm:text-3xl md:text-4xl lg:text-5xl"
+              className="mb-6 text-xl font-bold text-primary/80 sm:mb-8 sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl"
               data-aos="fade-up"
               data-aos-delay="400"
             >
@@ -181,8 +181,8 @@ const HeaderSection: FC = () => {
             </h2>
 
             {/* Description - Enhanced */}
-            <div className="mb-12 max-w-2xl space-y-4" data-aos="fade-up" data-aos-delay="600">
-              <p className="text-lg leading-relaxed text-primary/80 md:text-xl">
+            <div className="mb-8 max-w-2xl space-y-3 sm:mb-10 sm:space-y-4 md:mb-12" data-aos="fade-up" data-aos-delay="600">
+              <p className="text-base leading-relaxed text-primary/80 sm:text-lg md:text-xl">
                 I'm a{" "}
                 <span className="relative font-semibold text-accent">
                   Full-Stack Software Engineer
@@ -191,20 +191,24 @@ const HeaderSection: FC = () => {
                 with experience in web development, specializing in JavaScript and PHP.
               </p>
 
-              <p className="text-base leading-relaxed text-primary/60 md:text-lg">
+              <p className="text-sm leading-relaxed text-primary/60 sm:text-base md:text-lg">
                 I'm passionate about creating modern, scalable solutions that deliver exceptional user experiences.
               </p>
             </div>
 
             {/* Action Buttons - Enhanced */}
-            <div className="flex flex-col gap-4 sm:flex-row sm:gap-6" data-aos="fade-up" data-aos-delay="800">
+            <div className="flex flex-col gap-3 sm:flex-row sm:gap-4 md:gap-6" data-aos="fade-up" data-aos-delay="800">
               <a
                 href="https://drive.google.com/file/d/1VJOsa5rLHqqUFTGiLA0XsdfH5lxoz5GQ/view?usp=sharing"
                 target="_blank"
                 rel="noreferrer"
-                className="group relative inline-flex items-center justify-center gap-3 rounded-xl border-2 border-accent bg-accent px-8 py-4 font-semibold text-base_col transition-all duration-300 hover:scale-105 hover:bg-transparent hover:text-accent hover:shadow-lg hover:shadow-accent/25 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-base_col"
+                className="group relative inline-flex items-center justify-center gap-2 rounded-lg border-2 border-accent bg-accent px-6 py-3 text-sm font-semibold text-base_col transition-all duration-300 hover:scale-105 hover:bg-transparent hover:text-accent hover:shadow-lg hover:shadow-accent/25 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-base_col sm:gap-3 sm:rounded-xl sm:px-8 sm:py-4 sm:text-base"
               >
-                <svg className="h-5 w-5 transition-transform group-hover:scale-110" fill="currentColor" viewBox="0 0 20 20">
+                <svg
+                  className="h-4 w-4 transition-transform group-hover:scale-110 sm:h-5 sm:w-5"
+                  fill="currentColor"
+                  viewBox="0 0 20 20"
+                >
                   <path
                     fillRule="evenodd"
                     d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z"
@@ -217,10 +221,10 @@ const HeaderSection: FC = () => {
 
               <button
                 onClick={() => router.push("/projects")}
-                className="group relative inline-flex items-center justify-center gap-3 rounded-xl border-2 border-secondary/40 bg-transparent px-8 py-4 font-semibold text-secondary transition-all duration-300 hover:scale-105 hover:border-accent hover:bg-accent/5 hover:text-accent focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 focus:ring-offset-base_col"
+                className="group relative inline-flex items-center justify-center gap-2 rounded-lg border-2 border-secondary/40 bg-transparent px-6 py-3 text-sm font-semibold text-secondary transition-all duration-300 hover:scale-105 hover:border-accent hover:bg-accent/5 hover:text-accent focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 focus:ring-offset-base_col sm:gap-3 sm:rounded-xl sm:px-8 sm:py-4 sm:text-base"
               >
                 <svg
-                  className="h-5 w-5 transition-transform group-hover:translate-y-1"
+                  className="h-4 w-4 transition-transform group-hover:translate-y-1 sm:h-5 sm:w-5"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
