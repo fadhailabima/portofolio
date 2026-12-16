@@ -1,3 +1,4 @@
+import { siteIcons, siteManifest } from "@/constants/metadata";
 import type { FC } from "react";
 import Home from "@/features/Home";
 
@@ -38,11 +39,8 @@ export const metadata = {
       "max-snippet": -1
     }
   },
-  icons: {
-    icon: "/logo.svg",
-    shortcut: "/favicon.ico",
-    apple: "/logo.svg"
-  }
+  icons: siteIcons,
+  manifest: siteManifest
 };
 
 const Homepage: FC = () => {

@@ -1,3 +1,4 @@
+import { siteIcons, siteManifest } from "@/constants/metadata";
 import About from "@/features/About";
 
 export const metadata = {
@@ -24,11 +25,8 @@ export const metadata = {
     locale: "en_US",
     type: "website"
   },
-  icons: {
-    icon: "/logo.svg",
-    shortcut: "/favicon.ico",
-    apple: "/logo.svg"
-  }
+  icons: siteIcons,
+  manifest: siteManifest
 };
 
 const AboutPage = () => {
