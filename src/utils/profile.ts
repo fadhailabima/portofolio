@@ -223,3 +223,61 @@ export const caseStudies = [
     stack: ["Laravel", "PostgreSQL", "Oracle APEX"]
   }
 ];
+
+export interface LiveProject {
+  name: string;
+  role?: string;
+  url?: string;
+  domain?: string;
+  category: string;
+  desc: string;
+}
+
+export const liveProjects: LiveProject[] = [
+  {
+    name: "TraKerja",
+    url: "https://trakerja.com",
+    domain: "trakerja.com",
+    role: "Full-stack & deployment",
+    category: "Job platform",
+    desc: "Search jobs from many Indonesian platforms and career sites in one place, then track applications and CVs all the way to hired."
+  },
+  {
+    name: "Box Cetak",
+    url: "https://boxcetak.com",
+    domain: "boxcetak.com",
+    role: "Full-stack & deployment",
+    category: "Self-service printing",
+    desc: "Upload documents from a phone or laptop, pay with QRIS, and pick up prints from the nearest Box Cetak machine."
+  },
+  {
+    name: "Ticketing Anytime",
+    url: "https://anytimefs.id",
+    domain: "anytimefs.id",
+    role: "Full-stack & deployment",
+    category: "Operations",
+    desc: "Ticketing system for managing gym facility maintenance requests."
+  },
+  {
+    name: "PixelPlay",
+    url: "https://pixelplay.teknalogi.id",
+    domain: "pixelplay.teknalogi.id",
+    role: "Full-stack & deployment",
+    category: "Photo experience",
+    desc: "Capture the moment and bring the story to life."
+  },
+  {
+    name: "Teknalogi",
+    url: "https://teknalogi.id",
+    domain: "teknalogi.id",
+    role: "Full-stack & deployment",
+    category: "Company website",
+    desc: "Company website of PT Teknalogi Transformasi Digital."
+  },
+  {
+    name: "TeknaVault",
+    role: "Full-stack & deployment",
+    category: "Internal tool",
+    desc: "Credential vault for the infrastructure team, with AES-256-GCM encryption and audited access to every secret."
+  }
+];

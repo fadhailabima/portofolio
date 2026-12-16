@@ -1,10 +1,11 @@
-import { caseStudies, experiences, profile } from "@/utils/profile";
+import { FiArrowUpRight, FiLock } from "react-icons/fi";
+import { caseStudies, experiences, liveProjects, profile } from "@/utils/profile";
 import { stacks } from "@/utils/datas";
 
 const Work = () => {
   const stats = [
     { value: String(experiences.length), label: "Engineering roles since 2024" },
-    { value: String(caseStudies.length), label: "Production systems built or operated" },
+    { value: String(liveProjects.length), label: "Products live in production" },
     { value: `${Object.keys(stacks).length}+`, label: "Technologies worked with" }
   ];
 
@@ -16,8 +17,8 @@ const Work = () => {
           Real systems, used by real businesses.
         </h1>
         <p className="mt-6 text-base leading-relaxed md:text-lg">
-          A selection of production work, from building backend services to keeping enterprise platforms running. Each one
-          taught me something about writing software that holds up after it ships.
+          Products I built full-stack and took all the way to production, plus the enterprise platforms I keep running.
+          Each one taught me something about writing software that holds up after it ships.
         </p>
       </header>
 
@@ -30,7 +31,63 @@ const Work = () => {
         ))}
       </dl>
 
-      <div className="mt-24 space-y-24 md:space-y-32">
+      <section className="mt-24">
+        <div className="flex items-end justify-between gap-4">
+          <div>
+            <p className="eyebrow">Shipped</p>
+            <h2 className="section-title mt-3">Live in production</h2>
+          </div>
+          <p className="hidden items-center gap-2 text-sm sm:flex">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+            Serving real users today
+          </p>
+        </div>
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {liveProjects.map(project => {
+            const body = (
+              <>
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <p className="text-xs text-primary/70">{project.category}</p>
+                    <h3 className="mt-1.5 text-lg font-medium text-secondary">{project.name}</h3>
+                  </div>
+                  {project.url ? (
+                    <FiArrowUpRight
+                      size={18}
+                      className="mt-1 shrink-0 text-primary transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
+                    />
+                  ) : (
+                    <FiLock size={16} className="mt-1 shrink-0 text-primary/60" aria-label="Internal" />
+                  )}
+                </div>
+                <p className="mt-3 flex-1 text-sm leading-relaxed">{project.desc}</p>
+                <div className="mt-6 flex items-center justify-between gap-3 border-t border-line pt-4 text-xs">
+                  <span className="font-mono text-primary/70">{project.domain ?? "Internal, not public"}</span>
+                  {project.role && <span className="text-secondary/80">{project.role}</span>}
+                </div>
+              </>
+            );
+            const cls =
+              "group flex flex-col rounded-xl border border-line p-6 transition-colors duration-200 hover:border-primary/30";
+            return project.url ? (
+              <a key={project.name} href={project.url} target="_blank" rel="noreferrer" className={cls} data-aos="fade-up">
+                {body}
+              </a>
+            ) : (
+              <div key={project.name} className={cls} data-aos="fade-up">
+                {body}
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      <div className="mt-24">
+        <p className="eyebrow">Case studies</p>
+        <h2 className="section-title mt-3">How I&apos;ve worked</h2>
+      </div>
+
+      <div className="mt-16 space-y-24 md:space-y-32">
         {caseStudies.map((item, i) => (
           <article key={item.title} className="grid gap-8 md:grid-cols-[120px_1fr] md:gap-12" data-aos="fade-up">
             <p className="font-mono text-5xl font-medium leading-none text-line md:text-6xl">
