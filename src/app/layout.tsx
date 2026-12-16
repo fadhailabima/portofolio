@@ -6,34 +6,25 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 
 import "@/styles/globals.css";
-import { poppins, roboto_mono } from "@/constants/font";
-import { Contact, Navbar, Footer, ParticleBackground, LoadingScreen, ScrollIndicator } from "@/components";
+import { inter, mono } from "@/constants/font";
+import { Navbar, Footer } from "@/components";
 
 export default function RootLayout({ children }) {
   const pathname = usePathname();
 
   useEffect(() => {
-    AOS.init({
-      duration: 800,
-      easing: "ease-out-cubic",
-      once: false,
-      offset: 100
-    });
+    AOS.init({ duration: 600, easing: "ease-out", once: true, offset: 40 });
   }, []);
 
-  const superadmin = ["/auth/superadmin", "/dashboard/superadmin"];
+  const isAdmin = ["/auth/superadmin", "/dashboard/superadmin"].includes(pathname);
 
   return (
-    <html lang="en" className={`${poppins.variable} ${roboto_mono.variable} scroll-smooth`}>
+    <html lang="en" className={`${inter.variable} ${mono.variable} scroll-smooth`}>
       <head />
-      <body className="relative">
-        <LoadingScreen />
-        <ScrollIndicator />
-        <ParticleBackground />
-        {superadmin.includes(pathname) ? null : <Navbar />}
-        {superadmin.includes(pathname) ? null : <Contact />}
-        <main className={`relative z-10 ${superadmin.includes(pathname) ? "" : "container"}`}>{children}</main>
-        {superadmin.includes(pathname) ? null : <Footer />}
+      <body className="font-sans">
+        {!isAdmin && <Navbar />}
+        <main className="min-h-screen">{children}</main>
+        {!isAdmin && <Footer />}
       </body>
     </html>
   );

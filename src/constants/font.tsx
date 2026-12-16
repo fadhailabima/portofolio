@@ -1,14 +1,14 @@
-import { Poppins, Roboto_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
 
-export const poppins = Poppins({
-  weight: ["100", "300", "400", "500", "700", "900"],
+export const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-poppins",
-  display: "swap",
+  variable: "--font-inter",
+  display: "swap"
 });
 
-export const roboto_mono = Roboto_Mono({
+export const mono = JetBrains_Mono({
   subsets: ["latin"],
-  variable: "--font-roboto-mono",
-  display: "swap",
+  weight: ["400", "500"],
+  variable: "--font-mono",
+  display: "swap"
 });

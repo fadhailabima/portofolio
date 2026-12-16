@@ -1,79 +1,100 @@
-"use client";
+import { achievements, education, experiences, organizations } from "@/utils/profile";
 
-import React, { FC, useState } from "react";
-import { ContentEducation } from "./content-education";
-import { ContentOrganization } from "./content-organization";
-import { ContentWorkExperience } from "./content-work-experience";
-import { ContentAchievement } from "./content-achievement";
+const Heading = ({ eyebrow, title }: { eyebrow: string; title: string }) => (
+  <div className="md:sticky md:top-24 md:self-start">
+    <p className="eyebrow">{eyebrow}</p>
+    <h2 className="section-title mt-3">{title}</h2>
+  </div>
+);
 
-const ExperienceSection: FC = () => {
-  const [activeCategory, setActiveCategory] = useState("experience");
+const Org = ({ name, url }: { name: string; url?: string }) =>
+  url ? (
+    <a href={url} target="_blank" rel="noreferrer" className="link">
+      {name}
+    </a>
+  ) : (
+    <span className="text-secondary">{name}</span>
+  );
 
-  let selectedContent;
+const Row = ({ period, children }: { period: string; children: React.ReactNode }) => (
+  <li className="grid gap-2 py-8 first:pt-0 md:grid-cols-[160px_1fr] md:gap-8" data-aos="fade-up">
+    <p className="font-mono text-xs leading-6 text-primary/70">{period}</p>
+    <div>{children}</div>
+  </li>
+);
 
-  if (activeCategory === "education") {
-    selectedContent = <ContentEducation />;
-  } else if (activeCategory === "organizations") {
-    selectedContent = <ContentOrganization />;
-  } else if (activeCategory === "experience") {
-    selectedContent = <ContentWorkExperience />;
-  } else if (activeCategory === "achievements") {
-    selectedContent = <ContentAchievement />;
-  }
-
-  const categories = [
-    { name: "Work Experience", value: "experience" },
-    { name: "Achievements", value: "achievements" },
-    { name: "Education", value: "education" },
-    { name: "Organizations", value: "organizations" },
-  ];
-
+const ExperienceSection = () => {
   return (
-    <section className="px-4 pt-16 pb-12 sm:px-6 sm:pt-20 sm:pb-12 md:pt-24 lg:px-8 lg:pt-[100px] lg:pb-[60px]">
-      <div className="flex flex-col items-center justify-center gap-4 pb-16 sm:gap-5 sm:pb-20 md:pb-32">
-        <div className="mb-4 flex w-full items-center justify-start gap-3 sm:mb-5 sm:gap-4 lg:w-[776px]">
-          <h1
-            className="text-lg font-semibold text-secondary sm:text-xl md:text-2xl"
-            data-aos="fade-left"
-            data-aos-duration="300"
-            data-aos-once="true"
-          >
-            My Experience
-          </h1>
-          <div
-            className="h-[1px] w-20 bg-primary sm:w-32 md:w-96"
-            data-aos="zoom-in-left"
-            data-aos-duration="600"
-            data-aos-once="true"
-          ></div>
-        </div>
-        <div
-          className="flex flex-col items-center gap-4 sm:gap-5 md:flex-row md:items-start md:gap-8"
-          data-aos="fade-up"
-          data-aos-duration="800"
-          data-aos-once="true"
-        >
-          <div className="flex w-full flex-row overflow-x-scroll font-mono text-sm text-primary md:w-auto md:flex-col md:overflow-auto">
-            {categories.map((category) => (
-              <button
-                className={`w-auto whitespace-nowrap px-3 py-2 text-start text-xs transition-all duration-300 hover:bg-accent/10 hover:text-accent sm:px-4 sm:py-3 md:px-5 md:text-base ${
-                  activeCategory === category.value
-                    ? "bg-accent/10 text-accent"
-                    : ""
-                }`}
-                onClick={() => setActiveCategory(category.value)}
-                key={category.value}
-              >
-                {category.name}
-              </button>
-            ))}
-          </div>
-          <div className="h-[400px] w-full overflow-auto sm:h-[450px] sm:w-[350px] md:h-[480px] md:w-[490.78px] lg:w-[600px]">
-            {selectedContent}
-          </div>
-        </div>
-      </div>
-    </section>
+    <div className="space-y-28">
+      <section className="grid gap-10 md:grid-cols-[220px_1fr]">
+        <Heading eyebrow="Career" title="Experience" />
+        <ul className="divide-y divide-line">
+          {experiences.map(exp => (
+            <Row key={exp.company} period={exp.period}>
+              <h3 className="text-base font-medium text-secondary">
+                {exp.role} · <Org name={exp.company} url={exp.url} />
+              </h3>
+              <ul className="mt-4 space-y-2 text-sm leading-relaxed">
+                {exp.points.map(point => (
+                  <li key={point} className="relative pl-4 before:absolute before:left-0 before:top-[0.6em] before:h-1 before:w-1 before:rounded-full before:bg-primary/50">
+                    {point}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {exp.stack.map(s => (
+                  <span key={s} className="chip">
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </Row>
+          ))}
+        </ul>
+      </section>
+
+      <section className="grid gap-10 md:grid-cols-[220px_1fr]">
+        <Heading eyebrow="Recognition" title="Achievements" />
+        <ul className="divide-y divide-line">
+          {achievements.map(item => (
+            <Row key={item.title} period={item.date}>
+              <h3 className="text-base font-medium text-secondary">{item.title}</h3>
+              <p className="mt-1 text-sm">{item.issuer}</p>
+              <p className="mt-3 text-sm text-primary/80">{item.note}</p>
+            </Row>
+          ))}
+        </ul>
+      </section>
+
+      <section className="grid gap-10 md:grid-cols-[220px_1fr]">
+        <Heading eyebrow="Learning" title="Education" />
+        <ul className="divide-y divide-line">
+          {education.map(item => (
+            <Row key={item.title} period={item.period}>
+              <h3 className="text-base font-medium text-secondary">{item.title}</h3>
+              <p className="mt-1 text-sm">
+                <Org name={item.school} url={item.url} />
+              </p>
+              <p className="mt-3 text-sm text-primary/80">{item.note}</p>
+            </Row>
+          ))}
+        </ul>
+      </section>
+
+      <section className="grid gap-10 md:grid-cols-[220px_1fr]">
+        <Heading eyebrow="Leadership" title="Organizations" />
+        <ul className="divide-y divide-line">
+          {organizations.map(item => (
+            <Row key={item.title} period={item.period}>
+              <h3 className="text-base font-medium text-secondary">
+                {item.title} · <Org name={item.org} url={item.url} />
+              </h3>
+              <p className="mt-3 text-sm text-primary/80">{item.note}</p>
+            </Row>
+          ))}
+        </ul>
+      </section>
+    </div>
   );
 };
 
