@@ -23,8 +23,8 @@ const HeaderSection = () => {
         </p>
 
         <div className="mt-10 flex flex-wrap items-center gap-3">
-          <Link href="/projects" className="btn-primary">
-            View projects <FiArrowRight size={16} />
+          <Link href="/work" className="btn-primary">
+            View my work <FiArrowRight size={16} />
           </Link>
           <a href={profile.resume} target="_blank" rel="noreferrer" className="btn-ghost">
             Resume <FiArrowUpRight size={16} />

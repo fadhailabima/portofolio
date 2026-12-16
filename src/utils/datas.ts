@@ -31,10 +31,10 @@ import codeigniterIcon from "@icons/codeigniter.svg";
 const tools = {
   Git: { name: "Git", src: gitIcon, level: "Version control" },
   Docker: { name: "Docker", src: dockerIcon, level: "Containerization" },
-  Github: { name: "Github", src: githubIcon, level: "Git hosting" },
+  Github: { name: "GitHub", src: githubIcon, level: "Git hosting" },
   NPM: { name: "NPM", src: npmIcon, level: "Package manager" },
   Yarn: { name: "Yarn", src: yarnIcon, level: "Package manager" },
-  VSCode: { name: "VSCode", src: vscodeIcon, level: "Code editor" }
+  VSCode: { name: "VS Code", src: vscodeIcon, level: "Code editor" }
 };
 
 const stacks = {
@@ -42,12 +42,12 @@ const stacks = {
   CSS: { name: "CSS", src: cssIcon, level: "Advanced" },
   SASS: { name: "SASS", src: sassIcon, level: "Advanced" },
   PHP: { name: "PHP", src: phpIcon, level: "Advanced" },
-  JS: { name: "Javascript", src: jsIcon, level: "Advanced" },
-  Typescript: { name: "Typescript", src: typescriptIcon, level: "Intermediate" },
+  JS: { name: "JavaScript", src: jsIcon, level: "Advanced" },
+  Typescript: { name: "TypeScript", src: typescriptIcon, level: "Intermediate" },
   Webpack: { name: "Webpack", src: webpackIcon, level: "Advanced" },
   Vite: { name: "Vite", src: vite, level: "Advanced" },
-  React: { name: "ReactJS", src: reactIcon, level: "Advanced" },
-  NextJS: { name: "NextJS", src: nextjsIcon, level: "Advanced" },
+  React: { name: "React", src: reactIcon, level: "Advanced" },
+  NextJS: { name: "Next.js", src: nextjsIcon, level: "Advanced" },
   ReactQuery: {
     name: "React Query",
     src: reactQueryIcon,
@@ -55,7 +55,7 @@ const stacks = {
   },
   Laravel: { name: "Laravel", src: laravelIcon, level: "Advanced" },
   NodeJS: { name: "Node.js", src: nodejsIcon, level: "Advanced" },
-  Express: { name: "ExpressJS", src: expressIcon, level: "Intermediate" },
+  Express: { name: "Express.js", src: expressIcon, level: "Intermediate", invert: true },
   Golang: { name: "Golang", src: golangIcon, level: "Intermediate" },
   CodeIgniter: { name: "CodeIgniter", src: codeigniterIcon, level: "Intermediate" },
   Python: { name: "Python", src: pythonIcon, level: "Intermediate" },

@@ -9,9 +9,9 @@ const MainContent = () => {
       <section>
         <p className="eyebrow">What I do</p>
         <h2 className="section-title mt-3">Focus areas</h2>
-        <div className="mt-10 grid gap-px overflow-hidden rounded-xl border border-line bg-line md:grid-cols-3">
+        <div className="mt-10 grid gap-4 md:grid-cols-3">
           {focusAreas.map((area, i) => (
-            <div key={area.title} className="bg-base_col p-6 md:p-8" data-aos="fade-up" data-aos-delay={i * 80}>
+            <div key={area.title} className="rounded-xl border border-line p-6 md:p-8" data-aos="fade-up" data-aos-delay={i * 80}>
               <h3 className="text-base font-medium text-secondary">{area.title}</h3>
               <p className="mt-3 text-sm leading-relaxed">{area.desc}</p>
               <div className="mt-6 flex flex-wrap gap-2">

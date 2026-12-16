@@ -4,7 +4,7 @@ export const profile = {
   role: "Software & System Engineer",
   location: "Jakarta, Indonesia",
   email: "bimadharmawan6@gmail.com",
-  resume: "https://drive.google.com/file/d/1VJOsa5rLHqqUFTGiLA0XsdfH5lxoz5GQ/view?usp=sharing",
+  resume: "/resume.pdf",
   socials: {
     github: "https://github.com/fadhailabima",
     linkedin: "https://www.linkedin.com/in/fadhailbima",
@@ -151,5 +151,75 @@ export const focusAreas = [
     title: "Web Applications",
     desc: "Fast, SEO-friendly interfaces wired cleanly to backend services.",
     tools: ["Next.js", "React", "TypeScript", "Docker"]
+  }
+];
+
+export const caseStudies = [
+  {
+    title: "Production Platform Operations",
+    org: "PT Wide Technologies Indonesia",
+    year: "2026 — Now",
+    summary: "Keeping enterprise applications available across pre-production and production.",
+    context:
+      "Enterprise workloads running on Java application servers and Kubernetes, where downtime directly affects the business.",
+    contribution: [
+      "Run routine health checks and monitoring for availability and performance",
+      "Deploy releases across environments with minimal downtime",
+      "Operate WebLogic, JBoss, and OpenShift workloads, from scaling to troubleshooting"
+    ],
+    stack: ["OpenShift", "Kubernetes", "WebLogic", "JBoss"]
+  },
+  {
+    title: "Adhara Platform",
+    org: "PT Integrasi Logistik Cipta Solusi",
+    year: "2025 — 2026",
+    summary: "A B2B maritime digital ecosystem connecting port and terminal operations.",
+    context:
+      "Mission-critical logistics and terminal operating systems that ports rely on every day, with legacy services still running on CodeIgniter 3.",
+    contribution: [
+      "Integrated legacy CodeIgniter 3 APIs into the Adhara Platform",
+      "Shipped features and bug fixes in Golang alongside the core team",
+      "Handled Level 2 support and production fixes with DevOps"
+    ],
+    stack: ["Golang", "CodeIgniter 3", "Oracle", "Docker"]
+  },
+  {
+    title: "TraKerja",
+    org: "PT Teknalogi Transformasi Digital",
+    year: "2025",
+    summary: "A job application tracker with analytics, CV generation, and AI-powered CV analysis.",
+    context: "A full-stack product helping job seekers organize applications and improve their CVs.",
+    contribution: [
+      "Built and maintained the full-stack application",
+      "Designed REST APIs, business logic, and the database schema",
+      "Containerized the app with Docker for consistent environments"
+    ],
+    stack: ["Laravel", "MySQL", "Docker"]
+  },
+  {
+    title: "KelolaAja",
+    org: "PT Teknalogi Transformasi Digital",
+    year: "2025",
+    summary: "A headless CMS powering dynamic company profile websites.",
+    context: "Companies needed to manage their site content without developer involvement.",
+    contribution: [
+      "Built the CMS backend with Express.js and PostgreSQL",
+      "Structured content delivery through APIs",
+      "Integrated a Next.js frontend for fast, SEO-friendly pages"
+    ],
+    stack: ["Express.js", "PostgreSQL", "Next.js", "Docker"]
+  },
+  {
+    title: "HRIS Migration",
+    org: "PT Widya Presisi Solusi",
+    year: "2024 — 2025",
+    summary: "Moving a human resources system from Oracle APEX to Laravel.",
+    context: "An HRIS built on Oracle APEX was hard to scale and maintain as requirements grew.",
+    contribution: [
+      "Migrated the HRIS from Oracle APEX to Laravel",
+      "Migrated the company profile site from native PHP to Laravel",
+      "Designed Performance Management System mockups with the product team"
+    ],
+    stack: ["Laravel", "PostgreSQL", "Oracle APEX"]
   }
 ];
