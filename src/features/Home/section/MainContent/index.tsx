@@ -145,27 +145,27 @@ const MainContent: FC = () => {
               {[
                 {
                   icon: "🔧",
-                  title: "Web Development",
-                  description: "Building modern, responsive applications with cutting-edge technologies",
-                  skills: ["React", "Next.js", "TypeScript"],
+                  title: "Backend Development",
+                  description: "Designing RESTful APIs, business logic, and database schemas that scale",
+                  skills: ["Laravel", "Express.js", "Golang"],
                   gradient: "from-blue-500/20 to-cyan-500/20",
                   iconBg: "from-blue-500 to-cyan-500",
                   index: 0
                 },
                 {
-                  icon: "📱",
-                  title: "Mobile Development",
-                  description: "Creating seamless mobile experiences across all platforms",
-                  skills: ["React Native", "Flutter", "iOS/Android"],
+                  icon: "💻",
+                  title: "Web Development",
+                  description: "Building responsive, SEO-friendly web apps connected to backend APIs",
+                  skills: ["Next.js", "React", "TypeScript"],
                   gradient: "from-purple-500/20 to-pink-500/20",
                   iconBg: "from-purple-500 to-pink-500",
                   index: 1
                 },
                 {
                   icon: "☁️",
-                  title: "Cloud Solutions",
-                  description: "Deploying scalable, secure cloud infrastructure and services",
-                  skills: ["AWS", "Docker", "Kubernetes"],
+                  title: "System & Cloud Ops",
+                  description: "Deploying, monitoring, and scaling applications in production",
+                  skills: ["Docker", "OpenShift", "WebLogic"],
                   gradient: "from-green-500/20 to-emerald-500/20",
                   iconBg: "from-green-500 to-emerald-500",
                   index: 2

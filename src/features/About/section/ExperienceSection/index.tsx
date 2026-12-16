@@ -4,9 +4,10 @@ import React, { FC, useState } from "react";
 import { ContentEducation } from "./content-education";
 import { ContentOrganization } from "./content-organization";
 import { ContentWorkExperience } from "./content-work-experience";
+import { ContentAchievement } from "./content-achievement";
 
 const ExperienceSection: FC = () => {
-  const [activeCategory, setActiveCategory] = useState("education");
+  const [activeCategory, setActiveCategory] = useState("experience");
 
   let selectedContent;
 
@@ -16,12 +17,15 @@ const ExperienceSection: FC = () => {
     selectedContent = <ContentOrganization />;
   } else if (activeCategory === "experience") {
     selectedContent = <ContentWorkExperience />;
+  } else if (activeCategory === "achievements") {
+    selectedContent = <ContentAchievement />;
   }
 
   const categories = [
+    { name: "Work Experience", value: "experience" },
+    { name: "Achievements", value: "achievements" },
     { name: "Education", value: "education" },
     { name: "Organizations", value: "organizations" },
-    { name: "Work Experience", value: "experience" }
   ];
 
   return (
@@ -50,10 +54,12 @@ const ExperienceSection: FC = () => {
           data-aos-once="true"
         >
           <div className="flex w-full flex-row overflow-x-scroll font-mono text-sm text-primary md:w-auto md:flex-col md:overflow-auto">
-            {categories.map(category => (
+            {categories.map((category) => (
               <button
                 className={`w-auto whitespace-nowrap px-3 py-2 text-start text-xs transition-all duration-300 hover:bg-accent/10 hover:text-accent sm:px-4 sm:py-3 md:px-5 md:text-base ${
-                  activeCategory === category.value ? "bg-accent/10 text-accent" : ""
+                  activeCategory === category.value
+                    ? "bg-accent/10 text-accent"
+                    : ""
                 }`}
                 onClick={() => setActiveCategory(category.value)}
                 key={category.value}

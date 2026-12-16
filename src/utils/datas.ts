@@ -24,9 +24,13 @@ import webpackIcon from "@icons/webpack.svg";
 import expressIcon from "@icons/express.svg";
 import typescriptIcon from "@icons/typescript.svg";
 import reactQueryIcon from "@icons/react-query.svg";
+import golangIcon from "@icons/golang.svg";
+import dockerIcon from "@icons/docker.svg";
+import codeigniterIcon from "@icons/codeigniter.svg";
 
 const tools = {
   Git: { name: "Git", src: gitIcon, level: "Version control" },
+  Docker: { name: "Docker", src: dockerIcon, level: "Containerization" },
   Github: { name: "Github", src: githubIcon, level: "Git hosting" },
   NPM: { name: "NPM", src: npmIcon, level: "Package manager" },
   Yarn: { name: "Yarn", src: yarnIcon, level: "Package manager" },
@@ -51,7 +55,9 @@ const stacks = {
   },
   Laravel: { name: "Laravel", src: laravelIcon, level: "Advanced" },
   NodeJS: { name: "Node.js", src: nodejsIcon, level: "Advanced" },
-  Express: { name: "ExpressJS", src: expressIcon, level: "Beginner" },
+  Express: { name: "ExpressJS", src: expressIcon, level: "Intermediate" },
+  Golang: { name: "Golang", src: golangIcon, level: "Intermediate" },
+  CodeIgniter: { name: "CodeIgniter", src: codeigniterIcon, level: "Intermediate" },
   Python: { name: "Python", src: pythonIcon, level: "Intermediate" },
   Bootstrap: { name: "Bootstrap", src: bootstrapIcon, level: "Intermediate" },
   Tailwind: { name: "TailwindCSS", src: tailwindIcon, level: "Advanced" },

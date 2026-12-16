@@ -68,12 +68,12 @@ const HeaderSection: FC = () => {
                 </span>
               </h1>
               <h2 className="mb-8 text-2xl font-bold text-primary/80 sm:text-3xl md:text-4xl lg:text-5xl">
-                I build things for the web and mobile.
+                I build and run reliable software.
               </h2>
               <div className="mb-12 max-w-2xl space-y-4">
                 <p className="text-lg leading-relaxed text-primary/80 md:text-xl">
-                  I'm a Full-Stack Software Engineer with experience in software development, specializing in JavaScript and
-                  PHP.
+                  I'm a Software & System Engineer with experience across backend development, deployment, and keeping
+                  production systems running.
                 </p>
               </div>
             </div>
@@ -172,9 +172,9 @@ const HeaderSection: FC = () => {
               data-aos="fade-up"
               data-aos-delay="400"
             >
-              I build things for the{" "}
+              I build and run{" "}
               <span className="relative">
-                web and mobile
+                reliable software
                 <div className="absolute -bottom-2 left-0 h-1 w-full rounded-full bg-gradient-to-r from-accent to-secondary" />
               </span>
               .
@@ -185,14 +185,16 @@ const HeaderSection: FC = () => {
               <p className="text-base leading-relaxed text-primary/80 sm:text-lg md:text-xl">
                 I'm a{" "}
                 <span className="relative font-semibold text-accent">
-                  Full-Stack Software Engineer
+                  Software &amp; System Engineer
                   <div className="absolute -bottom-1 left-0 h-0.5 w-full rounded-full bg-accent/50" />
                 </span>{" "}
-                with experience in web development, specializing in JavaScript and PHP.
+                currently at PT Wide Technologies Indonesia, with a background in backend development using PHP, JavaScript,
+                and Go.
               </p>
 
               <p className="text-sm leading-relaxed text-primary/60 sm:text-base md:text-lg">
-                I'm passionate about creating modern, scalable solutions that deliver exceptional user experiences.
+                I build reliable backend services and keep them healthy in production, from APIs and databases to containers
+                on Kubernetes.
               </p>
             </div>
 
@@ -268,11 +270,11 @@ const HeaderSection: FC = () => {
           {[
             {
               label: "Years Experience",
-              value: "1+",
+              value: "2+",
               icon: "🚀",
               gradient: "from-accent to-secondary",
               delay: "0",
-              description: "Building web solutions"
+              description: "Building and running software"
             },
             {
               label: "Projects Completed",
@@ -284,7 +286,7 @@ const HeaderSection: FC = () => {
             },
             {
               label: "Technologies",
-              value: "10+",
+              value: "20+",
               icon: "🛠️",
               gradient: "from-accent via-secondary to-accent",
               delay: "200",

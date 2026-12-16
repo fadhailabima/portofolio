@@ -79,11 +79,12 @@ const HeaderSection: FC = () => {
                     <span className="bg-accent/15 rounded-lg border border-accent/30 px-3 py-1 font-bold text-accent shadow-sm">
                       Fadhail Athaillah Bima
                     </span>
-                    , an Informatics fresh graduate passionate about Software Development, with expertise in{" "}
+                    , a Computer Science graduate from Diponegoro University working as a System Engineer, with a strong
+                    focus on{" "}
                     <span className="rounded-lg border border-accent/40 bg-gradient-to-r from-accent/25 to-secondary/25 px-3 py-1 font-semibold text-accent shadow-sm">
                       Backend Development
                     </span>{" "}
-                    using JavaScript, PHP and Dart.
+                    using PHP, JavaScript, and Go.
                   </p>
                 </div>
               </div>
@@ -108,7 +109,8 @@ const HeaderSection: FC = () => {
                       Technical Expertise
                     </h3>
                     <p className="text-xs leading-relaxed text-primary transition-colors duration-300 group-hover:text-secondary sm:text-sm">
-                      Strong knowledge in Web Programming with focus on Backend Development. I specialize in building{" "}
+                      Experienced in backend development and production operations, from APIs to Kubernetes deployments. I
+                      build{" "}
                       <span className="rounded border border-accent/20 bg-accent/10 px-1 py-0.5 font-bold text-accent">
                         robust
                       </span>
@@ -161,8 +163,8 @@ const HeaderSection: FC = () => {
                 </h4>
                 <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
                   {[
-                    { skill: "Full-Stack", icon: "⚡", gradient: "from-accent to-secondary", bgGlow: "bg-accent/5" },
-                    { skill: "Backend Expert", icon: "🛠️", gradient: "from-secondary to-accent", bgGlow: "bg-secondary/5" },
+                    { skill: "Backend", icon: "⚡", gradient: "from-accent to-secondary", bgGlow: "bg-accent/5" },
+                    { skill: "System Ops", icon: "🛠️", gradient: "from-secondary to-accent", bgGlow: "bg-secondary/5" },
                     {
                       skill: "Problem Solver",
                       icon: "🧩",
@@ -241,7 +243,7 @@ const HeaderSection: FC = () => {
 
                   {/* Professional badge with better positioning */}
                   <div className="absolute bottom-6 left-6 translate-y-4 transform rounded-xl border border-white/20 bg-white/10 px-4 py-3 opacity-0 backdrop-blur-sm transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-                    <span className="font-mono text-sm font-medium text-accent">Full-Stack Developer</span>
+                    <span className="font-mono text-sm font-medium text-accent">Software &amp; System Engineer</span>
                   </div>
                 </div>
               </div>
